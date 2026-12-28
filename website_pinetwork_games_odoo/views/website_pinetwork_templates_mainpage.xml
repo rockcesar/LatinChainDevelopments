@@ -2295,6 +2295,10 @@
                             </div>
                             
                             <div style="margin-bottom:5px">
+                                <a href="https://www.youtube.com/@rockcesar85" target="_blank" class="col-12 btn btn-outline-success font-weight-bold text-black border-success" style="border: 2px solid;"><div style=""><i class="fa-brands fa-youtube"></i></div><div style="font-size:100%;" translate="no">YOUTUBE</div><div style="font-size:80%;">Channel</div></a>
+                            </div>
+                            
+                            <div style="margin-bottom:5px">
                                 <a href="/newsplayer" id="newsplayer_3" class="col-12 btn btn-outline-success font-weight-bold text-black border-success newsplayer" style="border: 2px solid;"><div style=""><i class="fa fa-newspaper-o"></i></div><div style="font-size:100%;" translate="no">NEWS</div><div style="font-size:80%;">Crypto news</div></a>
                             </div>
                             
@@ -4275,6 +4279,10 @@
                                         
                                         <div class="row" style="margin-bottom: 10px;">
                                             <a class="btn btn-block btn-success rounded col-12" style="border: 2px solid black; font-weight: bold;" href="https://t.me/rockcesarChannel" rel="noopener" target="_blank"><div style="display: inline"><i class="fa-brands fa-telegram"></i></div> <div style="display: inline">Telegram<br/>Channel</div></a>
+                                        </div>
+                                        
+                                        <div class="row" style="margin-bottom: 10px;">
+                                            <a class="btn btn-block btn-success rounded col-12" style="border: 2px solid black; font-weight: bold;" href="https://www.youtube.com/@rockcesar85" rel="noopener" target="_blank"><div style="display: inline"><i class="fa-brands fa-youtube"></i></div> <div style="display: inline">Youtube<br/>Channel</div></a>
                                         </div>
                                         
                                         <div style="margin-bottom: 10px;">
