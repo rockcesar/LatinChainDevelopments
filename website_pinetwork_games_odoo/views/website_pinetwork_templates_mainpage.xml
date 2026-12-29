@@ -4177,17 +4177,25 @@
                                                         <a t-if="mainnet in ['Mainnet ON', 'Mainnet OFF']" class="GoForwardLink btn btn-block btn-success rounded" style="border: 2px solid black; font-weight: bold;" href="https://news.latin-chain.com/p/latinchain-ecosystem-pi-network.html" rel="noopener" target="_blank"><div style=""><i class="fa-solid fa-lock-open"></i></div><div style="">Unlock v2</div><div style="">News</div></a>
                                                     </div>
                                                 </div>
-                                                <!--<div class="col-6" style="padding: 2px">
+                                                <div class="col-6" style="padding: 2px">
                                                     <div t-if="mainnet in ['Testnet ON', 'Testnet OFF']">
-                                                        <a t-if="mainnet in ['Testnet ON', 'Testnet OFF']" class="btn btn-block btn-success rounded" style="border: 2px solid black; font-weight: bold;" href="https://blog-rockcesar.latin-chain.com/p/latinchain-ecosystem-pi-network_0696745817.html" rel="noopener" target="_blank"><div style=""><i class="fa-solid fa-lock-open"></i></div><div style="">Unlock v2</div></a>
+                                                        <a t-if="mainnet in ['Testnet ON', 'Testnet OFF']" class="btn btn-block btn-success rounded" style="border: 2px solid black; font-weight: bold;" href="https://blog-rockcesar.latin-chain.com/p/latinchain-ecosystem-pi-network_0696745817.html" rel="noopener" target="_blank"><div style=""><i class="fa-solid fa-lock-open"></i></div><div style="">Unlock v3</div><div style="">Blog</div></a>
                                                     </div>
                                                     <div t-if="mainnet in ['Mainnet ON', 'Mainnet OFF']">
-                                                        <a t-if="mainnet in ['Mainnet ON', 'Mainnet OFF']" class="btn btn-block btn-success rounded" style="border: 2px solid black; font-weight: bold;" href="https://blog-rockcesar.latin-chain.com/p/latinchain-ecosystem-pi-network.html" rel="noopener" target="_blank"><div style=""><i class="fa-solid fa-lock-open"></i></div><div style="">Unlock v2</div></a>
+                                                        <a t-if="mainnet in ['Mainnet ON', 'Mainnet OFF']" class="btn btn-block btn-success rounded" style="border: 2px solid black; font-weight: bold;" href="https://blog-rockcesar.latin-chain.com/p/latinchain-ecosystem-pi-network.html" rel="noopener" target="_blank"><div style=""><i class="fa-solid fa-lock-open"></i></div><div style="">Unlock v3</div><div style="">Blog</div></a>
                                                     </div>
-                                                </div>-->
+                                                </div>
+                                                <div class="col-6" style="padding: 2px">
+                                                    <div t-if="mainnet in ['Testnet ON', 'Testnet OFF']">
+                                                        <a t-if="mainnet in ['Testnet ON', 'Testnet OFF']" class="btn btn-block btn-success rounded" style="border: 2px solid black; font-weight: bold;" href="https://blog-rockcesar.latin-chain.com/p/latinchain-ecosystem-pi-network_0696745817.html" rel="noopener" target="_blank"><div style=""><i class="fa-solid fa-lock-open"></i></div><div style="">Unlock v4</div><div style="">Blog</div></a>
+                                                    </div>
+                                                    <div t-if="mainnet in ['Mainnet ON', 'Mainnet OFF']">
+                                                        <a t-if="mainnet in ['Mainnet ON', 'Mainnet OFF']" class="btn btn-block btn-success rounded" style="border: 2px solid black; font-weight: bold;" href="https://blog-rockcesar.latin-chain.com/p/latinchain-ecosystem-pi-network.html" rel="noopener" target="_blank"><div style=""><i class="fa-solid fa-lock-open"></i></div><div style="">Unlock v4</div><div style="">Blog</div></a>
+                                                    </div>
+                                                </div>
                                                 <div class="col-6" style="padding: 2px">
                                                     <div class="show_test_app" style="">
-                                                        <button class="test_app btn btn-block btn-success rounded" style="border: 2px solid black; font-weight: bold;"><div style=""><i class="fa-solid fa-rectangle-ad"></i></div><div style="">Unlock v3</div><div style="">Pi Ad</div></button>
+                                                        <button class="test_app btn btn-block btn-success rounded" style="border: 2px solid black; font-weight: bold;"><div style=""><i class="fa-solid fa-rectangle-ad"></i></div><div style="">Unlock v5</div><div style="">Pi Ad</div></button>
                                                     </div>
                                                     
                                                     <div style="display: none;" class="row justify-content-center text-center show_test_app_loading">
@@ -4195,7 +4203,7 @@
                                                     </div>
                                                 </div>
                                                 <div class="col-6 getverified" style="padding: 2px">
-                                                    <button class="giving-tip btn btn-block btn-success rounded" style="border: 2px solid black; font-weight: bold;"><div style=""><i class="fa-solid fa-handshake-simple"></i></div><div style="">Unlock v4</div><div style="">Send tip</div></button>
+                                                    <button class="giving-tip btn btn-block btn-success rounded" style="border: 2px solid black; font-weight: bold;"><div style=""><i class="fa-solid fa-handshake-simple"></i></div><div style="">Unlock v6</div><div style="">Send tip</div></button>
                                                 </div>
                                                 <div class="col-6 getverified" style="padding: 2px">
                                                     <a class="PayPiLink btn btn-block btn-success rounded" style="border: 2px solid black; font-weight: bold;" href="/premium" target="_self"><div style=""><i class="fa-solid fa-battery-full"></i></div><div style="">Unlock-All</div><div style="">PREMIUM</div></a>
